@@ -13,21 +13,21 @@ asuhaFastino это библиотека является альтернатив
 
 ## Пример Blink
 
-`#include "asuhaFastino.h"
+`#include "asuhaFastino.h"`
 
-void setup()
-{
-  D13_Out; //Настраиваем пин D13 на выход
-}
+`void setup()`
+`{`
+  `D13_Out; //Настраиваем пин D13 на выход`
+`}`
 
-void loop()
-{
-label:  
+`void loop()`
+`{`
+`label:  `
  
- D13_High;
- D13_Low;
+ `D13_High;`
+ `D13_Low;`
  
-goto label; 
+`goto label; `
 }`
 
 ## SmallUart
@@ -100,7 +100,7 @@ Soft Reset
 **wdt_enable(timeout)** - Инициализация сторожевого таймера
  
 ## Возможные значения timeout 
-WDTO_15MS 
+WDTO_15MS
 WDTO_30MS 
 WDTO_60MS 
 WDTO_120MS 
