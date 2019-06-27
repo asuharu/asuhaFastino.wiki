@@ -100,13 +100,13 @@ Soft Reset
 **wdt_enable(timeout)** - Инициализация сторожевого таймера
  
 ## Возможные значения timeout 
-WDTO_15MS
-WDTO_30MS 
-WDTO_60MS 
-WDTO_120MS 
-WDTO_250MS 
-WDTO_500MS 
-WDTO_1S 
-WDTO_2S 
-WDTO_4S 
-WDTO_8S 
+`WDTO_15MS`
+`WDTO_30MS `
+`WDTO_60MS `
+`WDTO_120MS `
+`WDTO_250MS `
+`WDTO_500MS `
+`WDTO_1S `
+`WDTO_2S `
+`WDTO_4S `
+`WDTO_8S `
